@@ -1,0 +1,9 @@
+{
+  "name": "live-status",
+  "version": "0.1.0",
+  "description": "A side panel that shows who is working, on what, and how long it will take: usage limits, agents, suggestions, pictures and a roadmap",
+  "author": {
+    "name": "WeaponizedLego"
+  },
+  "types": "./types/index.d.ts"
+}

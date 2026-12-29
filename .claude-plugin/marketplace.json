@@ -29,6 +29,11 @@
       "name": "control-tower",
       "source": "./control-tower",
       "description": "A board for a sentinel-hill hub: every ticket worktree with its PR, checks and next step, the validate run, and guard rails that enforce the hub's steering"
+    },
+    {
+      "name": "live-status",
+      "source": "./live-status",
+      "description": "A side panel that shows who is working, on what, and how long it will take: usage limits, agents, suggestions, pictures and a roadmap"
     }
   ]
 }
